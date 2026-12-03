@@ -1,3 +1,12 @@
+---
+title: Dashboard CMR CCPNA
+emoji: 🦇
+colorFrom: green
+colorTo: blue
+sdk: docker
+app_port: 8000
+---
+
 # Dashboard CMR CCPNA
 
 Application web pour explorer les données CMR du programme CCPNA : carte interactive des trajectoires, phénologie, statistiques globales et fiches sites.
